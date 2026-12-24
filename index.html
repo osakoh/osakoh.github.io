@@ -4,13 +4,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Michael Okoh | Lead Software Engineer</title>
+  <title>Michael Osarodion | Lead Software Engineer</title>
   <meta name="description"
     content="Lead software engineer who builds AI products that read documents and quote their sources, from the database to deployment. Python, React, AWS. Open to remote roles in Canada.">
-  <meta name="author" content="Michael Okoh">
+  <meta name="author" content="Michael Osarodion">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://osakoh.github.io/">
-  <meta property="og:title" content="Michael Okoh | Lead Software Engineer">
+  <meta property="og:title" content="Michael Osarodion | Lead Software Engineer">
   <meta property="og:description"
     content="AI document products built end-to-end: a building safety compliance platform, an invoice processing platform and a multi-tenant assistant for teams. Python, React, AWS.">
   <meta property="og:image" content="https://osakoh.github.io/img/preview.png">
@@ -26,7 +26,7 @@
 
   <header class="nav">
     <div class="wrap">
-      <a class="nav-name" href="#top">Michael Okoh</a>
+      <a class="nav-name" href="#top">Michael Osarodion</a>
       <div class="nav-right">
         <nav aria-label="Main">
           <ul class="nav-links">
@@ -36,7 +36,14 @@
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
-        <button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false" hidden><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false" hidden><svg
+            class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+          </svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg></button>
       </div>
     </div>
   </header>
@@ -45,10 +52,12 @@
     <div class="wrap">
 
       <div class="hero text" id="top">
-        <img class="photo" src="img/photo.png" alt="Michael Okoh" width="88" height="88">
+        <img class="photo" src="img/photo.png" alt="Michael Osarodion" width="88" height="88">
         <h1>Lead Software Engineer</h1>
-        <p class="lead">I build AI products that read documents, quote the source behind every answer and leave the final
-          call to a person. I take them from data model to deployment as the sole engineer, in Python, React and AWS.</p>
+        <p class="lead">I build AI products that read documents, quote the source behind every answer and leave the
+          final
+          call to a person. I take them from data model to deployment as the sole engineer, in Python, React and AWS.
+        </p>
         <p class="meta">Based in Canada, open to remote contract and permanent roles.</p>
         <div class="actions">
           <a class="button" href="#contact">Get in touch</a>
@@ -60,7 +69,8 @@
       <ul class="results" aria-label="Results">
         <li><strong>3.6x faster</strong><span>Invoice reading, from over 90 seconds to under 25</span></li>
         <li><strong>40% cheaper</strong><span>Cost per AI answer, at higher accuracy</span></li>
-        <li><strong>$13 a month</strong><span>Hosting cost for 100,000 invoices, worked out from measured use</span></li>
+        <li><strong>$13 a month</strong><span>Hosting cost for 100,000 invoices, worked out from measured use</span>
+        </li>
       </ul>
 
       <section id="work" aria-labelledby="work-title">
@@ -81,238 +91,266 @@
 
         <div class="projects">
 
-        <article id="building-safety" class="project text" data-groups="ai reg full cloud writing">
-          <h3>AI building safety compliance platform</h3>
-          <p class="tags">AI and documents · Regulated · Full-stack · Cloud · Technical writing</p>
-          <p>Several organizations share one platform and each sees only its own buildings. Upload a safety document and
-            the platform sorts it by kind, reads it into structured fields and waits for a person to confirm every value.
-            I built all of it as the sole engineer: the data model, a rules engine the business changes without a
-            release, the AI reading, the front end and the deployment. Then I handed it over with full documentation.</p>
-          <ul class="facts">
-            <li>Every value shows the page, section and quote it came from, with a High, Medium or Low confidence band.
-              Low counts as not found. Nothing below the accept band counts until a person confirms it.</li>
-            <li>Benchmarked four PDF readers on real documents. My pick was 28% faster at the same accuracy.</li>
-            <li>Live data corrections run as commands with a dry run first, in order, from a release runbook.</li>
-          </ul>
-          <p class="meta">Django · PostgreSQL · Celery · Redis · Next.js · Docker</p>
-          <p><a class="writeup"
-              href="https://www.twine.net/mokoh/c21aap0/multi-tenant-building-safety-platform-ai-extraction-with-human-review">Read
-              the technical write-up</a></p>
-        </article>
-
-        <article class="project text" data-groups="ai reg cloud data">
-          <h3>AI invoice processing platform</h3>
-          <p class="tags">AI and documents · Regulated · Cloud · Data</p>
-          <p>A tax law change fixed the exact invoice format finance systems must receive. The platform reads PDFs and
-            phone photos from any supplier into that format, with no template per supplier. Every invoice passes three
-            checks: required fields, totals that add up, and reading confidence. Doubtful ones go to a person.</p>
-          <ul class="facts">
-            <li>Cut reading time from over 90 seconds per invoice to under 25 by pairing a full-page model read with
-              pattern matching for dates and totals.</li>
-            <li>Took a path that pinned every CPU core for three minutes per invoice down to seconds, after tracing it to
-              four configuration faults.</li>
-            <li>Switches AI provider automatically when one goes down. Customers get live, test and development API keys,
-              stored hashed and set to expire.</li>
-            <li>Ran the hosting sessions with the cloud providers and wrote the cost case: about $13 a month for 100,000
-              invoices.</li>
-          </ul>
-          <p class="meta">Django REST Framework · Celery · RabbitMQ · React · AWS · Terraform</p>
-          <p><a class="writeup" href="https://www.twine.net/mokoh/c1yzia0/ai-powered-financial-invoice-processing-api">Read
-              the technical write-up</a></p>
-        </article>
-
-        <article id="team-assistant" class="project" data-groups="ai cloud full writing">
-          <div class="text">
-            <h3>Multi-tenant AI assistant for teams</h3>
-            <p class="tags">AI and documents · Cloud and security · Full-stack · Technical writing</p>
-            <p>Ask a question and get an answer from your team's documents, with the source quoted beside every claim.
-              When the documents don't cover it, the assistant says so. Each team's library is private, kept apart by
-              the code and again by the database.</p>
+          <article id="building-safety" class="project text" data-groups="ai reg full cloud writing">
+            <h3>AI building safety compliance platform</h3>
+            <p class="tags">AI and documents · Regulated · Full-stack · Cloud · Technical writing</p>
+            <p>Several organizations share one platform and each sees only its own buildings. Upload a safety document
+              and
+              the platform sorts it by kind, reads it into structured fields and waits for a person to confirm every
+              value.
+              I built all of it as the sole engineer: the data model, a rules engine the business changes without a
+              release, the AI reading, the front end and the deployment. Then I handed it over with full documentation.
+            </p>
             <ul class="facts">
-              <li>Hybrid search, a reranker and tuned document pieces: answers backed by their sources more often, and 40% cheaper each.</li>
-              <li>A quality gate in CI blocks any change that makes answers worse. I proved it by breaking search on
-                purpose.</li>
-              <li>Each AI task runs on the model that tested best for it, picked by hand-marking real answers.</li>
-              <li>An AI agent drafts document fixes and waits for a person's approval. Documents that tell the AI to
-                approve itself fail every time.</li>
-              <li>Reads over 30 file types, scans and handwriting included. Long reads resume where they stopped.</li>
+              <li>Every value shows the page, section and quote it came from, with a High, Medium or Low confidence
+                band.
+                Low counts as not found. Nothing below the accept band counts until a person confirms it.</li>
+              <li>Benchmarked four PDF readers on real documents. My pick was 28% faster at the same accuracy.</li>
+              <li>Live data corrections run as commands with a dry run first, in order, from a release runbook.</li>
             </ul>
-          </div>
+            <p class="meta">Django · PostgreSQL · Celery · Redis · Next.js · Docker</p>
+            <p><a class="writeup"
+                href="https://www.twine.net/mokoh/c21aap0/multi-tenant-building-safety-platform-ai-extraction-with-human-review">Read
+                the technical write-up</a></p>
+          </article>
 
-          <div class="shots">
-            <figure>
-              <img src="img/answer-with-sources.webp" width="1019" height="1060" loading="lazy"
-                alt="An answer about password length, with the source page open beside it and the quoted lines highlighted">
-              <figcaption>Each numbered marker opens the source page, with the quoted lines highlighted.</figcaption>
-            </figure>
-            <figure>
-              <img src="img/suggested-edit.webp" width="670" height="960" loading="lazy"
-                alt="An AI-drafted change to a document, marked in red and green, waiting for a person to accept, edit or dismiss it">
-              <figcaption>When a source changes, the AI drafts the fix. Nothing changes until a person accepts it.
-              </figcaption>
-            </figure>
-          </div>
-
-          <div class="text">
-            <h3>New: files and images in one question</h3>
+          <article class="project text" data-groups="ai reg cloud data">
+            <h3>AI invoice processing platform</h3>
+            <p class="tags">AI and documents · Regulated · Cloud · Data</p>
+            <p>A tax law change fixed the exact invoice format finance systems must receive. The platform reads PDFs and
+              phone photos from any supplier into that format, with no template per supplier. Every invoice passes three
+              checks: required fields, totals that add up, and reading confidence. Doubtful ones go to a person.</p>
             <ul class="facts">
-              <li>Attach, drop or paste files and images into one question. They stay with that conversation and never
-                join the team's library.</li>
-              <li>Every file is checked, virus scanned and refused in plain words when it can't be read. Phone photos
-                are turned upright first.</li>
-              <li>The same file twice is kept and paid for once.</li>
-              <li>The server stays responsive when many scanned files arrive at once.</li>
-              <li>A monthly spending limit per team. Long reads pause at the limit and continue when there's room.</li>
+              <li>Cut reading time from over 90 seconds per invoice to under 25 by pairing a full-page model read with
+                pattern matching for dates and totals.</li>
+              <li>Took a path that pinned every CPU core for three minutes per invoice down to seconds, after tracing it
+                to
+                four configuration faults.</li>
+              <li>Switches AI provider automatically when one goes down. Customers get live, test and development API
+                keys,
+                stored hashed and set to expire.</li>
+              <li>Ran the hosting sessions with the cloud providers and wrote the cost case: about $13 a month for
+                100,000
+                invoices.</li>
             </ul>
+            <p class="meta">Django REST Framework · Celery · RabbitMQ · React · AWS · Terraform</p>
+            <p><a class="writeup"
+                href="https://www.twine.net/mokoh/c1yzia0/ai-powered-financial-invoice-processing-api">Read
+                the technical write-up</a></p>
+          </article>
 
-            <div class="planned">
-              <p class="label">Next, not built yet</p>
+          <article id="team-assistant" class="project" data-groups="ai cloud full writing">
+            <div class="text">
+              <h3>Multi-tenant AI assistant for teams</h3>
+              <p class="tags">AI and documents · Cloud and security · Full-stack · Technical writing</p>
+              <p>Ask a question and get an answer from your team's documents, with the source quoted beside every claim.
+                When the documents don't cover it, the assistant says so. Each team's library is private, kept apart by
+                the code and again by the database.</p>
               <ul class="facts">
-                <li>Send attached PDFs straight to the model, which answered more accurately in testing.</li>
-                <li>Read image-only pages with the vision model.</li>
-                <li>Check every cited sentence against its quote, and show both sides when sources disagree.</li>
+                <li>Hybrid search, a reranker and tuned document pieces: answers backed by their sources more often, and
+                  40% cheaper each.</li>
+                <li>A quality gate in CI blocks any change that makes answers worse. I proved it by breaking search on
+                  purpose.</li>
+                <li>Each AI task runs on the model that tested best for it, picked by hand-marking real answers.</li>
+                <li>An AI agent drafts document fixes and waits for a person's approval. Documents that tell the AI to
+                  approve itself fail every time.</li>
+                <li>Reads over 30 file types, scans and handwriting included. Long reads resume where they stopped.</li>
               </ul>
             </div>
-            <p class="meta">FastAPI · PostgreSQL with pgvector · LangGraph · MCP · Next.js · TypeScript</p>
-            <p><a class="writeup" href="https://www.twine.net/mokoh/c222cb0/rag-document-assistant-with-llm-agents-cited-answers-controlled-cost-nextjs-typescript-python">Read the technical write-up</a></p>
-          </div>
-        </article>
 
-        <article class="project text" data-groups="reg full writing">
-          <h3>Compliance report platform for fire engineers</h3>
-          <p class="tags">Regulated · Full-stack · Technical writing</p>
-          <p>Engineers fill in one form and get the finished Word report back, after review and approval by role. Every
-            report now comes out the same, whoever wrote it.</p>
-          <ul class="facts">
-            <li>Rebuilt the report template with sections the engineers configure, after their feedback at the first
-              demo.</li>
-            <li>Fixed a slowing dashboard: N+1 queries and missing indexes, found with EXPLAIN ANALYZE.</li>
-            <li>Wrote the user guides.</li>
-          </ul>
-          <p class="meta">Django · PostgreSQL · Celery · python-docx · Terraform</p>
-          <p><a class="writeup" href="https://www.twine.net/mokoh/c1yzib0/enterprise-document-management-and-compliance-platform">Read the technical
-              write-up</a></p>
-        </article>
+            <div class="shots">
+              <figure>
+                <img src="img/answer-with-sources.webp" width="1019" height="1060" loading="lazy"
+                  alt="An answer about password length, with the source page open beside it and the quoted lines highlighted">
+                <figcaption>Each numbered marker opens the source page, with the quoted lines highlighted.</figcaption>
+              </figure>
+              <figure>
+                <img src="img/suggested-edit.webp" width="670" height="960" loading="lazy"
+                  alt="An AI-drafted change to a document, marked in red and green, waiting for a person to accept, edit or dismiss it">
+                <figcaption>When a source changes, the AI drafts the fix. Nothing changes until a person accepts it.
+                </figcaption>
+              </figure>
+            </div>
 
-        <article class="project text" data-groups="cloud writing">
-          <h3>Emergency kill switch for an analytics platform</h3>
-          <p class="tags">Cloud and security · Technical writing</p>
-          <p>One message cuts the platform off the network. Every rule removed is saved, and one restore puts them all
-            back. It runs as a dry run unless someone turns that off on purpose, and reports each action to Slack. I wrote
-            the design documents and the test-run report the security team holds.</p>
-          <p class="meta">AWS Lambda · SNS · DynamoDB · Terraform</p>
-        </article>
+            <div class="text">
+              <h3>New: files and images in one question</h3>
+              <ul class="facts">
+                <li>Attach, drop or paste files and images into one question. They stay with that conversation and never
+                  join the team's library.</li>
+                <li>Every file is checked, virus scanned and refused in plain words when it can't be read. Phone photos
+                  are turned upright first.</li>
+                <li>The same file twice is kept and paid for once.</li>
+                <li>The server stays responsive when many scanned files arrive at once.</li>
+                <li>A monthly spending limit per team. Long reads pause at the limit and continue when there's room.
+                </li>
+              </ul>
 
-        <article class="project text" data-groups="cloud">
-          <h3>Zero-downtime releases with automatic rollback</h3>
-          <p class="tags">Cloud and security</p>
-          <p>Blue-green releases with canary traffic shifting: a failed release rolls itself back. Every environment, from
-            development to production, is built from the same shared Terraform modules, with no manual step from merge to
-            live.</p>
-          <p class="meta">ECS · CodeDeploy · ECR · EventBridge · GitHub Actions · Terraform</p>
-        </article>
+              <div class="planned">
+                <p class="label">Next, not built yet</p>
+                <ul class="facts">
+                  <li>Send attached PDFs straight to the model, which answered more accurately in testing.</li>
+                  <li>Read image-only pages with the vision model.</li>
+                  <li>Check every cited sentence against its quote, and show both sides when sources disagree.</li>
+                </ul>
+              </div>
+              <p class="meta">FastAPI · PostgreSQL with pgvector · LangGraph · MCP · Next.js · TypeScript</p>
+              <p><a class="writeup"
+                  href="https://www.twine.net/mokoh/c222cb0/rag-document-assistant-with-llm-agents-cited-answers-controlled-cost-nextjs-typescript-python">Read
+                  the technical write-up</a></p>
+            </div>
+          </article>
 
-        <article class="project text" data-groups="cloud data">
-          <h3>Spark workspaces for analysts</h3>
-          <p class="tags">Cloud and security · Data</p>
-          <p>Analysts get their own Spark workspace with least-privilege access. I also found why Airflow's web interface
-            was half reachable behind the company's security proxy, a DNS lookup returning one address of two, and fixed
-            it.</p>
-          <p class="meta">EMR Serverless · Spark · Glue · Athena · Airflow on MWAA</p>
-        </article>
+          <article class="project text" data-groups="reg full writing">
+            <h3>Compliance report platform for fire engineers</h3>
+            <p class="tags">Regulated · Full-stack · Technical writing</p>
+            <p>Engineers fill in one form and get the finished Word report back, after review and approval by role.
+              Every
+              report now comes out the same, whoever wrote it.</p>
+            <ul class="facts">
+              <li>Rebuilt the report template with sections the engineers configure, after their feedback at the first
+                demo.</li>
+              <li>Fixed a slowing dashboard: N+1 queries and missing indexes, found with EXPLAIN ANALYZE.</li>
+              <li>Wrote the user guides.</li>
+            </ul>
+            <p class="meta">Django · PostgreSQL · Celery · python-docx · Terraform</p>
+            <p><a class="writeup"
+                href="https://www.twine.net/mokoh/c1yzib0/enterprise-document-management-and-compliance-platform">Read
+                the technical
+                write-up</a></p>
+          </article>
 
-        <article class="project text" data-groups="cloud">
-          <h3>Secure cloud desktops, GPU included</h3>
-          <p class="tags">Cloud and security</p>
-          <p>One audited security log for every desktop, and a weekly meeting I led with the security team. One bulky
-            desktop image became a lean base patched once, with images for each kind of user. I built and deployed the
-            Nvidia GPU desktop, and replaced five deployment scripts with one pipeline.</p>
-          <p class="meta">Kubernetes · Argo CD · Istio · Fluentd · Prometheus · Grafana · GitLab CI/CD</p>
-        </article>
+          <article class="project text" data-groups="cloud writing">
+            <h3>Emergency kill switch for an analytics platform</h3>
+            <p class="tags">Cloud and security · Technical writing</p>
+            <p>One message cuts the platform off the network. Every rule removed is saved, and one restore puts them all
+              back. It runs as a dry run unless someone turns that off on purpose, and reports each action to Slack. I
+              wrote
+              the design documents and the test-run report the security team holds.</p>
+            <p class="meta">AWS Lambda · SNS · DynamoDB · Terraform</p>
+          </article>
 
-        <article class="project text" data-groups="data reg full">
-          <h3>Central government data platform</h3>
-          <p class="tags">Data · Regulated · Full-stack</p>
-          <p>Staff configure datasets in a step-by-step form that saves as they go, signed in with their existing GitHub
-            accounts and checked for membership. Approved changes reach other systems automatically. Data from councils is
-            validated on arrival, every upload is tracked, and errors reach the team in Slack.</p>
-          <p class="meta">Flask · FastAPI · PostgreSQL · SQS · Sentry</p>
-        </article>
+          <article class="project text" data-groups="cloud">
+            <h3>Zero-downtime releases with automatic rollback</h3>
+            <p class="tags">Cloud and security</p>
+            <p>Blue-green releases with canary traffic shifting: a failed release rolls itself back. Every environment,
+              from
+              development to production, is built from the same shared Terraform modules, with no manual step from merge
+              to
+              live.</p>
+            <p class="meta">ECS · CodeDeploy · ECR · EventBridge · GitHub Actions · Terraform</p>
+          </article>
 
-        <article class="project text" data-groups="full reg">
-          <h3>Portfolio platform for financial advisors</h3>
-          <p class="tags">Full-stack · Regulated</p>
-          <p>Angular micro-frontends added to a platform advisors use every day, with design-system components written
-            once and usable in any framework. Node.js services keep outside data in sync.</p>
-          <p class="meta">Angular · TypeScript · Stencil · Node.js · Express · Figma</p>
-        </article>
+          <article class="project text" data-groups="cloud data">
+            <h3>Spark workspaces for analysts</h3>
+            <p class="tags">Cloud and security · Data</p>
+            <p>Analysts get their own Spark workspace with least-privilege access. I also found why Airflow's web
+              interface
+              was half reachable behind the company's security proxy, a DNS lookup returning one address of two, and
+              fixed
+              it.</p>
+            <p class="meta">EMR Serverless · Spark · Glue · Athena · Airflow on MWAA</p>
+          </article>
 
-        <article class="project text" data-groups="data full">
-          <h3>Python 3 migration on a live learning platform</h3>
-          <p class="tags">Data · Full-stack</p>
-          <p>Moved a core library of over 400 files to Python 3 with its full test suite running throughout, which
-            unblocked the Celery 5 upgrade. Synced subscriptions to Salesforce within its rate limits, with card payments,
-            email and marketing sign-ups alongside.</p>
-          <p class="meta">Django · Celery · MySQL · MongoDB · Elasticsearch · Salesforce</p>
-        </article>
+          <article class="project text" data-groups="cloud">
+            <h3>Secure cloud desktops, GPU included</h3>
+            <p class="tags">Cloud and security</p>
+            <p>One audited security log for every desktop, and a weekly meeting I led with the security team. One bulky
+              desktop image became a lean base patched once, with images for each kind of user. I built and deployed the
+              Nvidia GPU desktop, and replaced five deployment scripts with one pipeline.</p>
+            <p class="meta">Kubernetes · Argo CD · Istio · Fluentd · Prometheus · Grafana · GitLab CI/CD</p>
+          </article>
 
-        <article class="project text" data-groups="full">
-          <h3>Real-time collaboration platform for teams</h3>
-          <p class="tags">Full-stack and real-time</p>
-          <p>Every change appears in every open browser at once, and a browser that drops its connection catches up when
-            it returns. Two people editing one task never overwrite each other. One set of types runs the server, the web
-            app and the command line tool.</p>
-          <p class="meta">TypeScript · Hono · React 19 · PostgreSQL 18 · Zod · Playwright</p>
-        </article>
+          <article class="project text" data-groups="data reg full">
+            <h3>Central government data platform</h3>
+            <p class="tags">Data · Regulated · Full-stack</p>
+            <p>Staff configure datasets in a step-by-step form that saves as they go, signed in with their existing
+              GitHub
+              accounts and checked for membership. Approved changes reach other systems automatically. Data from
+              councils is
+              validated on arrival, every upload is tracked, and errors reach the team in Slack.</p>
+            <p class="meta">Flask · FastAPI · PostgreSQL · SQS · Sentry</p>
+          </article>
 
-        <article class="project text" data-groups="mobile ai full">
-          <h3>AR app that checks your furniture fits before you move</h3>
-          <p class="tags">Mobile · AI · Full-stack</p>
-          <p>Drag your furniture onto a rental's floor plan, then confirm the fit in the real room with augmented reality.
-            The server measures clearance against walls and other furniture, and a vision model reads photos of each
-            piece. Pre-release.</p>
-          <p class="meta">React Native · ViroReact · Django REST Framework · Celery</p>
-        </article>
+          <article class="project text" data-groups="full reg">
+            <h3>Portfolio platform for financial advisors</h3>
+            <p class="tags">Full-stack · Regulated</p>
+            <p>Angular micro-frontends added to a platform advisors use every day, with design-system components written
+              once and usable in any framework. Node.js services keep outside data in sync.</p>
+            <p class="meta">Angular · TypeScript · Stencil · Node.js · Express · Figma</p>
+          </article>
 
-        <article class="project text" data-groups="ai data full">
-          <h3>AI downtime tracking for production lines</h3>
-          <p class="tags">AI · Data · Full-stack</p>
-          <p>Machines report each stoppage, AI suggests the reason and a supervisor confirms it. Duplicate and broken
-            machine events are caught on arrival, with zero data loss under load. Passes WCAG 2.2 AA in light and dark.</p>
-          <p class="meta">Django · Node.js · Express · Next.js · Celery</p>
-        </article>
+          <article class="project text" data-groups="data full">
+            <h3>Python 3 migration on a live learning platform</h3>
+            <p class="tags">Data · Full-stack</p>
+            <p>Moved a core library of over 400 files to Python 3 with its full test suite running throughout, which
+              unblocked the Celery 5 upgrade. Synced subscriptions to Salesforce within its rate limits, with card
+              payments,
+              email and marketing sign-ups alongside.</p>
+            <p class="meta">Django · Celery · MySQL · MongoDB · Elasticsearch · Salesforce</p>
+          </article>
 
-        <article class="project text" data-groups="full">
-          <h3>Developer networking platform</h3>
-          <p class="tags">Full-stack</p>
-          <p>Developer profiles, posts and comments, with each person's latest GitHub repositories pulled in live. Secure
-            token sign-in and validation on every form.</p>
-          <p class="meta">MongoDB · Express · React · Node.js</p>
-          <p><a class="writeup" href="https://www.twine.net/mokoh/c1z7jo0/developer-networking-platform">Read the
-              technical write-up</a></p>
-        </article>
+          <article class="project text" data-groups="full">
+            <h3>Real-time collaboration platform for teams</h3>
+            <p class="tags">Full-stack and real-time</p>
+            <p>Every change appears in every open browser at once, and a browser that drops its connection catches up
+              when
+              it returns. Two people editing one task never overwrite each other. One set of types runs the server, the
+              web
+              app and the command line tool.</p>
+            <p class="meta">TypeScript · Hono · React 19 · PostgreSQL 18 · Zod · Playwright</p>
+          </article>
 
-        <article class="project text" data-groups="data">
-          <h3>YouTube stats streamed through Kafka</h3>
-          <p class="tags">Data</p>
-          <p>Views, likes and comments stream into Kafka, every message checked against a schema, with alerts when the
-            numbers move.</p>
-          <p class="meta">Python · Kafka · Confluent Schema Registry</p>
-        </article>
+          <article class="project text" data-groups="mobile ai full">
+            <h3>AR app that checks your furniture fits before you move</h3>
+            <p class="tags">Mobile · AI · Full-stack</p>
+            <p>Drag your furniture onto a rental's floor plan, then confirm the fit in the real room with augmented
+              reality.
+              The server measures clearance against walls and other furniture, and a vision model reads photos of each
+              piece. Pre-release.</p>
+            <p class="meta">React Native · ViroReact · Django REST Framework · Celery</p>
+          </article>
 
-        <article id="writing" class="project text writing-samples" data-groups="writing">
-          <h3>Writing samples: help articles for AI features</h3>
-          <p class="tags">Technical writing</p>
-          <p>The guides that teach people to use and trust what I build.</p>
-          <ul class="samples">
-            <li><a class="writeup" href="writing/getting-started.html">Get started: ask your first question</a><br>
-              A getting-started guide for the team assistant: a first trusted answer in ten minutes, and how to check
-              it.</li>
-            <li><a class="writeup" href="writing/review-ai-values.html">Review the values read from a document</a><br>
-              A how-to for compliance managers: confirm what the AI read, and what High, Medium and Low confidence
-              mean.</li>
-          </ul>
-        </article>
+          <article class="project text" data-groups="ai data full">
+            <h3>AI downtime tracking for production lines</h3>
+            <p class="tags">AI · Data · Full-stack</p>
+            <p>Machines report each stoppage, AI suggests the reason and a supervisor confirms it. Duplicate and broken
+              machine events are caught on arrival, with zero data loss under load. Passes WCAG 2.2 AA in light and
+              dark.</p>
+            <p class="meta">Django · Node.js · Express · Next.js · Celery</p>
+          </article>
+
+          <article class="project text" data-groups="full">
+            <h3>Developer networking platform</h3>
+            <p class="tags">Full-stack</p>
+            <p>Developer profiles, posts and comments, with each person's latest GitHub repositories pulled in live.
+              Secure
+              token sign-in and validation on every form.</p>
+            <p class="meta">MongoDB · Express · React · Node.js</p>
+            <p><a class="writeup" href="https://www.twine.net/mokoh/c1z7jo0/developer-networking-platform">Read the
+                technical write-up</a></p>
+          </article>
+
+          <article class="project text" data-groups="data">
+            <h3>YouTube stats streamed through Kafka</h3>
+            <p class="tags">Data</p>
+            <p>Views, likes and comments stream into Kafka, every message checked against a schema, with alerts when the
+              numbers move.</p>
+            <p class="meta">Python · Kafka · Confluent Schema Registry</p>
+          </article>
+
+          <article id="writing" class="project text writing-samples" data-groups="writing">
+            <h3>Writing samples: help articles for AI features</h3>
+            <p class="tags">Technical writing</p>
+            <p>The guides that teach people to use and trust what I build.</p>
+            <ul class="samples">
+              <li><a class="writeup" href="writing/getting-started.html">Get started: ask your first question</a><br>
+                A getting-started guide for the team assistant: a first trusted answer in ten minutes, and how to check
+                it.</li>
+              <li><a class="writeup" href="writing/review-ai-values.html">Review the values read from a document</a><br>
+                A how-to for compliance managers: confirm what the AI read, and what High, Medium and Low confidence
+                mean.</li>
+            </ul>
+          </article>
         </div>
       </section>
 
